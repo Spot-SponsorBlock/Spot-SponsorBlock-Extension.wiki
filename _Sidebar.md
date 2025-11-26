@@ -1,6 +1,6 @@
 #### Downloads
 
-* [Android](https://github.com/Spot-SponsorBlock/Spot-SponsorBlock-Extension/wiki/Android)
+* [Android](Android)
 * [Safari](url)
 * [Edge](url)
 * [Testing a Pull Request](url)
