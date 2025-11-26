@@ -4,7 +4,7 @@
 * [Android](Android)
 * [Safari](Safari)
 * [Edge](Edge)
-* [Testing a Pull Request](Testing-a Pull-Request)
+* [Testing a Pull Request](Testing-a-Pull-Request)
 * [Chromium Unpacked Install](Chromium-Unpacked-Install)
 
 #### Information
